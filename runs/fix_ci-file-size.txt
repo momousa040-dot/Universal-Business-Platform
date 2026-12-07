@@ -1,0 +1,8 @@
+branch: fix/ci-file-size  sha: 98a7b90  run: 2
+build: failure  test: skipped
+
+build errors (8):
+ollConfigurationRepository, IPayrollOperationsRepository, IPayrollStatutoryRepository, IPayrollOpeningBalanceRepository, IPayrollRunRepository, IEmployeeRepository, PayrollEmployeeCalculator, IPayrollSimulationRepository, PayrollPolicyResolver, PayrollDataProviderService, ISettingsService)' [/home/runner/work/Universal-Business-Platform/Universal-Business-Platform/tests/Ubp.Tests/Ubp.Tests.csproj]
+viderTests.cs(177,74): error CS1061: 'PayrollDataProviderFixture' does not contain a definition for 'Cache' and no accessible extension method 'Cache' accepting a first argument of type 'PayrollDataProviderFixture' could be found (are you missing a using directive or an assembly reference?) [/home/runner/work/Universal-Business-Platform/Universal-Business-Platform/tests/Ubp.Tests/Ubp.Tests.csproj]
+viderTests.cs(177,86): error CS1061: 'PayrollDataProviderFixture' does not contain a definition for 'Cache' and no accessible extension method 'Cache' accepting a first argument of type 'PayrollDataProviderFixture' could be found (are you missing a using directive or an assembly reference?) [/home/runner/work/Universal-Business-Platform/Universal-Business-Platform/tests/Ubp.Tests/Ubp.Tests.csproj]
+ollConfigurationRepository, IPayrollOperationsRepository, IPayrollStatutoryRepository, IPayrollOpeningBalanceRepository, IPayrollRunRepository, IEmployeeRepository, PayrollEmployeeCalculator, IPayrollSimulationRepository, PayrollPolicyResolver, PayrollDataProviderService, ISettingsService)' [/home/runner/work/Universal-Business-Platform/Universal-Business-Platform/tests/Ubp.Tests/Ubp.Tests.csproj]
